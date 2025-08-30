@@ -1,0 +1,1 @@
+void mainpage_create();
